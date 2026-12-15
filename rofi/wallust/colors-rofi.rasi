@@ -1,0 +1,44 @@
+* {
+active-background: #28252f;
+active-foreground: #f08a5d;
+normal-background: #1c1a21;
+normal-foreground: #c9c9d5;
+urgent-background: #1c1a21;
+urgent-foreground: #f08a5d;
+
+alternate-active-background: #28252f;
+alternate-active-foreground: #f08a5d;
+alternate-normal-background: #1c1a21;
+alternate-normal-foreground: #c9c9d5;
+alternate-urgent-background: #1c1a21;
+alternate-urgent-foreground: #f08a5d;
+
+selected-active-background: #d6246e;
+selected-active-foreground: #eeeef5;
+selected-normal-background: #d6246e;
+selected-normal-foreground: #eeeef5;
+selected-urgent-background: #f08a5d;
+selected-urgent-foreground: #1c1a21;
+
+background-color: #1c1a21;
+background: rgba(28,26,33,0.7);
+foreground: #c9c9d5;
+border-color: #d6246e;
+
+color0: #28252f;
+color1: #16141a;
+color2: #3a1f2d;
+color3: #a02052;
+color4: #7a1a45;
+color5: #a85a7a;
+color6: #d9a38a;
+color7: #c9c9d5;
+color8: #8a8794;
+color9: #1c1a21;
+color10: #3a2430;
+color11: #f08a5d;
+color12: #d6246e;
+color13: #f05a9a;
+color14: #f7a77f;
+color15: #eeeef5;
+}

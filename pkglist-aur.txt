@@ -1,0 +1,6 @@
+cura-bin
+gtk-engine-murrine
+supergfxctl
+ttf-victor-mono
+wallust
+xclicker
